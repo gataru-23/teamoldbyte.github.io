@@ -154,7 +154,7 @@
 	padding: 1rem 0 0.5rem 0;
 	font-family: 'Dubai', 'LINESeedKR';
 }
-.add-craft-section .battle-editor-section .battle-type-block:hover .battle-type-example,
+.add-craft-section .battle-editor-section .battle-type-block > label:hover .battle-type-example,
 .add-craft-section .battle-editor-section .battle-type-block .btn-check:checked+.btn-outline-fico .battle-type-example{
 	color: #fff;
 } 
